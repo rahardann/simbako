@@ -18,7 +18,7 @@ class C_FAQ extends Controller
     {
         $rules = [
             'pertanyaan' => 'required|string|max:64',
-            'jawaban' => 'required|string|max:255',
+            'jawaban' => 'required|string|max:2000',
         ];
 
         $messages = [
@@ -48,7 +48,7 @@ class C_FAQ extends Controller
 
         $rules = [
             'pertanyaan' => 'required|string|max:64',
-            'jawaban' => 'required|string|max:255',
+            'jawaban' => 'required|string|max:2000',
         ];
 
         $messages = [

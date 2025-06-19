@@ -101,8 +101,8 @@
             </form>
         </div>
         <!-- Footer -->
-        @include('master.footer')
     </section>
+    @include('master.footer')
     <script>
         if (performance.getEntriesByType("navigation")[0].type === "back_forward") {
             // Hapus alert login gagal

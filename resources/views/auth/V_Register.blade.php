@@ -153,8 +153,8 @@
             </form>
         </div>
         <!-- Footer -->
-        @include('master.footer')
     </section>
+    @include('master.footer')
     <script>
         if (performance.getEntriesByType("navigation")[0].type === "back_forward") {
             const successAlert = document.querySelector('[data-success-alert]');
